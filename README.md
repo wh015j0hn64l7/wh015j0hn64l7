@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I currently work in Network Operations and looking to further my knowledge and skills in the Cloud & Security domains
 <!--
 **wh015j0hn64l7/wh015j0hn64l7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
